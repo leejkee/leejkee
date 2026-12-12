@@ -1,10 +1,10 @@
-## About Me
-
-* Aspiring embedded software engineer focused on firmware development.
-* Currently working with STM32 and learning embedded systems.
+# About Me
+Interested in engineering systems that connect software, hardware, and real-world applications.
 * Email: [leejkee@163.com](mailto:leejkee@163.com)
 
-## Skills
+### Engineering Interests
 
-- C and Modern C++
-- Embedded build systems: CMake and Keil MDK
+- Software Architecture & Automation
+- AI-assisted Software Engineering
+- Embedded Systems & Digital Control
+
